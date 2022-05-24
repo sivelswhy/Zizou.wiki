@@ -11,7 +11,7 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 | ------------- | ------------- |
 | Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
 | Météo  | [News API](https://newsapi.org/) |
-| Météo  | [News API](https://newsapi.org/) |
+| Qrcode  | [GoQR](https://goqr.me/) |
 | Virus  | [Virus Total API](https://www.virustotal.com) |
 
 
