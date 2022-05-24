@@ -1,1 +1,16 @@
-Welcome to the Zizou wiki!
+# Bienvenue sur le Wiki du BOT Discord "Zizou"
+### 🇺🇸 View the Wiki in English by following this link
+
+Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT
+
+## Ressources Utiles 
+* [Inviter le BOT](https://discord.com/api/oauth2/authorize?client_id=964222935445426246&permissions=139707534529&scope=bot%20applications.commands)
+### Libraires Utilisés 
+| Utilisation de la librairie  | Nom de la libraire |
+| ------------- | ------------- |
+| Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
+| Météo  | [News API](https://newsapi.org/) |
+| Météo  | [News API](https://newsapi.org/) |
+| Virus  | [Virus Total API](https://www.virustotal.com) |
+
+
