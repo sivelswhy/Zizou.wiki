@@ -11,6 +11,6 @@ Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT
 | Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
 | Météo  | [News API](https://newsapi.org/) |
 | Météo  | [News API](https://newsapi.org/) |
-| Virus  | [Virus Total API](https://www.virustotal.com/api) |
+| Virus  | [Virus Total API](https://www.virustotal.com) |
 
 
