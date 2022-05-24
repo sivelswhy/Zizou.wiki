@@ -1,4 +1,3 @@
-# La commande Weather
 
 Vous allez toujours sur votre téléphone pour regarder la météo ? Eh bien plus maintenant ! 
 Avec la commande weather, vous pouvez directement récupérer la météo d'une ville ou même d'un pays depuis discord.
