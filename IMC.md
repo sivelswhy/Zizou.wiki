@@ -1,4 +1,3 @@
-# La commande IMC
 
 La commande IMC vous permet, depuis Discord, de calculer votre [IMC](https://www.passeportsante.net/fr/Nutrition/Regimes/Fiche.aspx?doc=IMC)
 
