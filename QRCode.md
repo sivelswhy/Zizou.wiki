@@ -1,4 +1,3 @@
-# Commande QRCode
 
 Avec la commande QRCode, vous pouvez créer un QRCode depuis discord.
 
