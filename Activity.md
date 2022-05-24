@@ -1,4 +1,4 @@
-# La commande Activity
+
 
 La commande Activity vous permet de pouvoir lancer des gens directement dans Discord avec par exemple YouTube, le Poker ou encore une Version de [Skribbl.io](https://skribbl.io/) remodelée façon Discord.
 
