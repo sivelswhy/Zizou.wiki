@@ -1,4 +1,3 @@
-# La commande News
 
 La commande news vous permet depuis Discord, de voir les principales news d'un pays provenant de différentes sources.
 
