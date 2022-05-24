@@ -1,4 +1,3 @@
-# Commande 8Ball
 
 La commande `8ball`, aussi simple qu'il le soit, vous permer de poser une question au BOT et d'attendre une réponse *les réponses ne sont pas forcément très gentille.*
 
