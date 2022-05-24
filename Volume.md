@@ -4,3 +4,5 @@ La commande volume vous permet de changer le volume du BOT pour toutes les perso
 ### Paramètres Requis
 
 * `volume` : Le volume auquel vous souhaitez mettre le BOT. Celui-ci doit-être compris entre **0** et **100**
+
+### Résultat
