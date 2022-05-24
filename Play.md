@@ -1,5 +1,3 @@
-# La commande Play
-
 La commande play vous permet de jouer dans le salon vocal où vous êtes actuellement, de jouer de la musique
 
 ### Paramètres requis
