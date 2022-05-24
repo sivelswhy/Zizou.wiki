@@ -1,4 +1,3 @@
-# La commande OS
 
 Le Commande OS ne nécessite que quelques informations peut utiles mais sympatique à savoir.
 
