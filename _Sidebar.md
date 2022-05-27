@@ -30,3 +30,5 @@
 * [8Ball](https://github.com/sivelswhy/Zizou/wiki/8Ball)
 
 * [Activity](https://github.com/sivelswhy/Zizou/wiki/Activity)
+
+* [Virus IP](https://github.com/sivelswhy/Zizou/wiki/)
