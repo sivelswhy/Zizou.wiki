@@ -5,12 +5,12 @@ La commande IMC vous permet, depuis Discord, de calculer votre [IMC](https://www
 
 **Votre taille en CENTIMÈTRE**
 
-![image](https://user-images.githubusercontent.com/82051273/170091092-665e67fc-88d1-4d27-bf31-b1e1e78d5ab6.png)
+### Paramètres requis
 
-**Votre poids en KG**
+* `taille` : La taille en **CM** (exemple : 1M50 ⇾ 150 cm)
 
-![image](https://user-images.githubusercontent.com/82051273/170091183-72614985-bf1f-4332-854f-f362a938da67.png)
+* `poids` : Votre poids en **KG**
 
-***
+### Résultat
 
 ![image](https://user-images.githubusercontent.com/82051273/170091352-e80a7aaa-d910-46bc-8282-0659202345b9.png)
