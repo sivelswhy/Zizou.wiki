@@ -31,4 +31,4 @@
 
 * [Activity](https://github.com/sivelswhy/Zizou/wiki/Activity)
 
-* [Virus IP](https://github.com/sivelswhy/Zizou/wiki/)
+* [Virus IP](https://github.com/sivelswhy/Zizou/wiki/Virus-IP)
