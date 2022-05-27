@@ -6,7 +6,7 @@ La Commande Virus IP vous permet de scanner une adresse IP pour vérifier si cel
 
 # ⚠️ Attention ⚠️ 
 
-Ces données sont à but informatives ! Nous ne concevons en aucun les actions illégales effectués avec ces données !
+Ces données sont à but informatives ! Nous ne concevons en aucun cas les actions illégales effectués avec ces données !
 
 ### Résultat
 ![image](https://user-images.githubusercontent.com/82051273/170713462-9b3adf3c-7bed-48e4-bc89-bc6439deac98.png)
