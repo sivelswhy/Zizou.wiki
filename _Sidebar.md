@@ -32,3 +32,5 @@
 * [Activity](https://github.com/sivelswhy/Zizou/wiki/Activity)
 
 * [Virus IP](https://github.com/sivelswhy/Zizou/wiki/Virus-IP)
+
+* [Visage Inexistant et Aléatoire](https://github.com/sivelswhy/Zizou/wiki/Random-Face)
