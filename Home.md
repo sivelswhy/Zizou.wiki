@@ -17,5 +17,6 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 | Météo  | [News API](https://newsapi.org/) |
 | Qrcode  | [GoQR](https://goqr.me/) |
 | Virus  | [Virus Total API](https://www.virustotal.com) |
+| Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
 
 
