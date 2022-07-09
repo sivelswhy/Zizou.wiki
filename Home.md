@@ -10,8 +10,9 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 
 ***
 
-### Libraires Utilisés 
-| Utilisation de la librairie  | Nom de la libraire |
+### Librairies Utilisés 
+
+| Utilisation de la librairies  | Nom de la libraire |
 | ------------- | ------------- |
 | Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
 | Météo  | [News API](https://newsapi.org/) |
