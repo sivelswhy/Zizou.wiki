@@ -17,6 +17,8 @@
 
 # Commande à intérêt général 
 
+* [Support](https://github.com/sivelswhy/Zizou/wiki/Support)
+
 * [Weather (météo)](https://github.com/sivelswhy/Zizou/wiki/Weather)
 
 * [OS](https://github.com/sivelswhy/Zizou/wiki/OS)
