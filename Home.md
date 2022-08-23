@@ -1,11 +1,10 @@
 # Bienvenue sur le Wiki du BOT Discord "Zizou"
-### 🇺🇸  View the Wiki in English by following this link (in development)
 
 Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT.
-Veuillez noter que le bot est encore en développement et que les screens fourni sur la documentation ne sont pas forcément à jour
+Veuillez noter que le bot est encore en développement et que les screens fourni sur la documentation ne sont pas forcément à jour.
 
 ## Ressources Utiles 
-* [Inviter le BOT](https://discord.com/api/oauth2/authorize?client_id=964222935445426246&permissions=139707534529&scope=bot%20applications.commands)
+* **[Inviter le BOT](https://discord.com/api/oauth2/authorize?client_id=964222935445426246&permissions=139707534529&scope=bot%20applications.commands)**
 
 
 ***
@@ -19,5 +18,6 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 | Qrcode  | [GoQR](https://goqr.me/) |
 | Virus  | [Virus Total API](https://www.virustotal.com) |
 | Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
-
+| Bus de normandie | [API NomadCar14](https://nomadcar14.fr] |
+| Images en ligne | [Cloudinary](https://cloudinary.com) |
 
