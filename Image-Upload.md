@@ -7,4 +7,5 @@ La commande `/image upload` vous permet d'envoyer une image en ligne d'où vous 
 * `image` : l'image que vous souhaitez publier.
 
 ### Résultat
-![image](https://user-images.githubusercontent.com/82051273/186230942-8a090892-871b-4c76-bcef-e4ffc90df4e6.png)
+
+![image](https://user-images.githubusercontent.com/82051273/186231064-da5a8281-f817-48bf-a8cc-9dadba72253d.png)
