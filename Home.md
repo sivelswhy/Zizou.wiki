@@ -18,6 +18,6 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 | Qrcode  | [GoQR](https://goqr.me/) |
 | Virus  | [Virus Total API](https://www.virustotal.com) |
 | Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
-| Bus de normandie | [API NomadCar14](https://nomadcar14.fr] |
+| Bus de normandie | [API NomadCar14](https://nomadcar14.fr) |
 | Images en ligne | [Cloudinary](https://cloudinary.com) |
 
