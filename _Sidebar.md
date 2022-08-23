@@ -36,3 +36,7 @@
 * [Virus IP](https://github.com/sivelswhy/Zizou/wiki/Virus-IP)
 
 * [Visage Inexistant et Aléatoire](https://github.com/sivelswhy/Zizou/wiki/Random-Face)
+
+* [Pile Ou Face](https://github.com/sivelswhy/Zizou/wiki/Pile-ou-Face)
+
+* [Trajet Normandie](https://github.com/sivelswhy/Zizou/wiki/Trajet-Normandie)
