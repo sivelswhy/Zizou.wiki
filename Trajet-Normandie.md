@@ -1,6 +1,6 @@
 La commande `/trajet normandie` vous permet d'avoir les horaires de bus de normandie
 
-**⚠️ Ces trajets ne s'appliquent pas au bus du groupe ![image](https://user-images.githubusercontent.com/82051273/186237967-f8d929db-bce8-4c16-abc9-e295d5aa70ab.png)Twisto (trajet intra-Caen/Caen-la-mer) mais uniquement pour les bus du groupe Nomad
+**⚠️ Ces trajets ne s'appliquent pas au bus du groupe ![image](https://user-images.githubusercontent.com/82051273/186237967-f8d929db-bce8-4c16-abc9-e295d5aa70ab.png)Twisto (trajet intra-Caen/Caen-la-mer) mais uniquement pour les bus du groupe Nomad**
 
 ### Paramètres requis
 * `depart` : Le départ de votre trajet. Une complétion automatique est à utiliser. Si non utilisé, votre trajet ne marchera pas.
