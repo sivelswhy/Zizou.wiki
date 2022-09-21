@@ -10,4 +10,5 @@ La commande `/trajet normandie` vous permet d'avoir les horaires de bus de norma
 
 ### Résultat
 
-![image](https://user-images.githubusercontent.com/82051273/186238401-7c23b0a1-04ee-44c4-9cb1-b852967b6b84.png)
+![image](https://user-images.githubusercontent.com/82051273/191517280-092b270b-e7c3-4d29-a7a5-cb4cdc933c84.png)
+
