@@ -8,6 +8,8 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 
 * **[Contribuer au développement/voir le code source](https://github.com/sivelswhy)**
 
+* [Statut Du bot](https://zizoustatus.statuspage.io/)
+
 ***
 
 ### Librairies Utilisés 
