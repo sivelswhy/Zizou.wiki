@@ -16,11 +16,11 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 
 | Utilisation de la librairies  | Nom de la libraire |
 | ------------- | ------------- |
-| Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
-| Météo  | [News API](https://newsapi.org/) |
-| Qrcode  | [GoQR](https://goqr.me/) |
-| Virus  | [Virus Total API](https://www.virustotal.com) |
-| Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
-| Bus de normandie | [API NomadCar14](https://nomadcar14.fr) |
-| Images en ligne | [Cloudinary](https://cloudinary.com) |
+| 🔗 Lien avec l'api de Discord  | [Discord.JS](https://discord.js.org/)  |
+| 🌤️ Météo  | [News API](https://newsapi.org/) |
+| 🤳 Qrcode  | [GoQR](https://goqr.me/) |
+| 🦠 Virus  | [Virus Total API](https://www.virustotal.com) |
+| 👨‍🦲 Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
+| 🚌 Bus de normandie | [API NomadCar14](https://nomadcar14.fr) |
+| 🖼️🧳 Stockage d'images en ligne | [Cloudinary](https://cloudinary.com) |
 
