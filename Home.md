@@ -4,11 +4,11 @@ Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT
 Veuillez noter que le bot est encore en développement et que les screens fourni sur la documentation ne sont pas forcément à jour.
 
 ## Ressources Utiles 
-* **[Inviter le BOT](https://discord.com/api/oauth2/authorize?client_id=964222935445426246&permissions=139707534529&scope=bot%20applications.commands)**
+* **[✉️ Inviter le BOT](https://discord.com/api/oauth2/authorize?client_id=964222935445426246&permissions=139707534529&scope=bot%20applications.commands)**
 
-* **[Contribuer au développement/voir le code source](https://github.com/sivelswhy)**
+* **[⚒️ Contribuer au développement/voir le code source](https://github.com/sivelswhy)**
 
-* [Statut Du bot](https://zizoustatus.statuspage.io/)
+* **[🕰️ Statut Du bot](https://zizoustatus.statuspage.io/)**
 
 ***
 
