@@ -37,14 +37,14 @@ At the moment, translation only works with commands name (
 
 ### But how can I help for translation ?
 
-You can help translations with going to the [localization file](https://github.com/sivelswhy/Zizou/tree/master/localization), creating a file named with `yourLanguageCode.json`, for example `pl.json` for poland
+You can help translations with going to the [localization file](https://github.com/sivelswhy/Zizou/tree/master/localization), creating a file named with `yourLanguageCode.json`, for example `pl.json` for Polish
 
 Here's the list of a available languages (languages supported by discord)
 
 | Country Code  | Country name |
 | ------------- | ------------- |
 | th  | Thailand  |
-| vi  | Virgin Islands (U.S.) |
+| vi  | Vietnamese |
 | he  | Hebrew (Israel) |
 | l(lowercase L)t | Lithuanian (Lithuania) |
 | pt-br  | Portuguese-Brazilian (Brazil) |
