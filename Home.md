@@ -1,5 +1,7 @@
 # Bienvenue sur le Wiki du BOT Discord "Zizou"
 
+# We are looking for translator ! 
+
 Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT.
 Veuillez noter que le bot est encore en développement et que les screens fourni sur la documentation ne sont pas forcément à jour.
 
@@ -23,4 +25,57 @@ Veuillez noter que le bot est encore en développement et que les screens fourni
 | 👨‍🦲 Visage Inexistant  | [This Person Does Not Exist](https://this-person-does-not-exist.com/en) |
 | 🚌 Bus de normandie | [API NomadCar14](https://nomadcar14.fr) |
 | 🖼️🧳 Stockage d'images en ligne | [Cloudinary](https://cloudinary.com) |
+
+# Translation
+
+At the moment, translation only works with commands name (
+![image](https://user-images.githubusercontent.com/82051273/193452245-9173387e-55f6-4451-b7ce-ca344195ac29.png)
+), even if we are working on making it work with commands responses.
+
+* Q : How can I set the languages of the commands for my server ?
+* A : The language used is the one in your **[discord account settings](https://support.discord.com/hc/en-us/articles/216406447-How-can-I-change-Discord-s-Language-)**.
+
+### But how can I help for translation ?
+
+You can help translations with going to the [localization file](https://github.com/sivelswhy/Zizou/tree/master/localization), creating a file named with `yourLanguageCode.json`, for example `pl.json` for poland
+
+Here's the list of a available languages (languages supported by discord)
+
+| Country Code  | Country name |
+| ------------- | ------------- |
+| th  | Thailand  |
+| vi  | Virgin Islands (U.S.) |
+| he  | Hebrew (Israel) |
+| l(lowercase L)t | Lithuanian (Lithuania) |
+| pt-br  | Portuguese-Brazilian (Brazil) |
+| ja | Japanese (Japan) |
+| fi | Finnish (Finland) |
+| zh-cn | Chinese (PRC) |
+| hi | Hindi (India) |
+| de | German (Germany) |
+| hr | Croatian (Croatia) |
+| it | Italian (Italia |
+| nl | Dutch |
+| cz | Czech (Czechia) |
+| no | Norwegian (Norwegia) | 
+| es-ES | Spanish (Spain) |
+| uk | Ukrainian (Ukraine) |
+| bg | Bulgarian (Bulgaria |
+| da | Danish |
+| el | Greek (Greece) |
+| ro | Romanian (Romania) |
+| sv-SE | Swedish (Sweden) |
+| ru | Russian (Russia) |
+| ko | Korean (Korea) |
+| zh-tw | Chinese (Taiwan) |
+| ar | Arabic |
+| hu | Hungarian (Hungaria) |
+| tr | Turkish |
+| pl | Polish |
+
+
+
+
+
+
 
