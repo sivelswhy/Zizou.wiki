@@ -37,13 +37,13 @@ At the moment, translation only works with commands name (
 
 ### But how can I help for translation ?
 
-You can help translations with going to the [`localization file`](https://github.com/sivelswhy/Zizou/tree/master/localization), creating a file named with `yourLanguageCode.json`, for example `pl.json` for Polish and copying the file in [`fr.json`](https://github.com/sivelswhy/Zizou/blob/master/localization/fr.json) with replacing the values. Once the file done and approved by a maintainer, a maintainer will add the language to [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js). If needed, you can check in [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) what values.
+You can help translations with going to the [`localization file`](https://github.com/sivelswhy/Zizou/tree/master/localization), create a file named with `yourLanguageCode.json`, for example `pl.json` for Polish and copying the file in [`fr.json`](https://github.com/sivelswhy/Zizou/blob/master/localization/fr.json) with replacing the values. Once the file done and approved by a maintainer, a maintainer will add the language to [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js). If needed, you can check in [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) what values.
 
 * Q : But why isn't there a file for English translations ?
 
-* A :  Because english is the default language of the BOT, and we directly put it in the [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) file. If someone people one day need it in a localization file, we will work on it. (For Discord, if a language isn't provided in the translations, it will the default one, so english. This is why we put English and not French, to reach more people.
+* A :  Because English is the default language of the BOT, and we directly put it in the [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) file. If some people one day need it in a localization file, we will work on it. For Discord, if a language isn't provided in the translations, it will the default one, so English. This is why we put English and not French, to reach more people.
 
-Here's the list of a available languages (languages supported by discord)
+Here's the list of available languages (languages supported by discord)
 
 | Country Code  | Country name |
 | ------------- | ------------- |
@@ -61,7 +61,7 @@ Here's the list of a available languages (languages supported by discord)
 | it | Italian (Italia |
 | nl | Dutch |
 | cz | Czech (Czechia) |
-| no | Norwegian (Norwegia) | 
+| no | Norwegian (Norway) | 
 | es-ES | Spanish (Spain) |
 | uk | Ukrainian (Ukraine) |
 | bg | Bulgarian (Bulgaria |
@@ -73,7 +73,7 @@ Here's the list of a available languages (languages supported by discord)
 | ko | Korean (Korea) |
 | zh-tw | Chinese (Taiwan) |
 | ar | Arabic |
-| hu | Hungarian (Hungaria) |
+| hu | Hungarian (Hungary) |
 | tr | Turkish |
 | pl | Polish |
 
