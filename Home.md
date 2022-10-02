@@ -41,7 +41,7 @@ You can help translations with going to the [`localization file`](https://github
 
 * Q : But why isn't there a file for English translations ?
 
-* A :  Because English is the default language of the BOT, and we directly put it in the [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) file. If some people one day need it in a localization file, we will work on it. For Discord, if a language isn't provided in the translations, it will the default one, so English. This is why we put English and not French, to reach more people.
+* A :  Because English is the default language of the BOT, and we directly put it in the [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) file. If some people one day need it in a localization file, we will work on it. For Discord, if a language isn't provided in the translations, it will use the default one, so English. This is why we put English and not French, to reach more people.
 
 Here's the list of available languages (languages supported by discord)
 
