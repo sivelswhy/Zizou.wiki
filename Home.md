@@ -1,6 +1,6 @@
 # Bienvenue sur le Wiki du BOT Discord "Zizou"
 
-# We are looking for translator ! 
+# We are looking for translator ! -> https://github.com/sivelswhy/Zizou/wiki#but-how-can-i-help-for-translation-
 
 Ce Wiki est à but informatif et n'est pas indispensable à l'utilisation du BOT.
 Veuillez noter que le bot est encore en développement et que les screens fourni sur la documentation ne sont pas forcément à jour.
