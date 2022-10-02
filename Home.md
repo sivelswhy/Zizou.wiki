@@ -37,7 +37,7 @@ At the moment, translation only works with commands name (
 
 ### But how can I help for translation ?
 
-You can help translations with going to the [`localization file`](https://github.com/sivelswhy/Zizou/tree/master/localization), create a file named with `yourLanguageCode.json`, for example `pl.json` for Polish and copying the content of the file [`fr.json`](https://github.com/sivelswhy/Zizou/blob/master/localization/fr.json) with replacing the values. Once the file done and approved by a maintainer, a maintainer will add the language to [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) _**(If not done by yourself)**_. If needed, you can check in [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) what values.
+You can help translations with going to the [`localization file`](https://github.com/sivelswhy/Zizou/tree/master/localization), create a file named with `yourLanguageCode.json`, for example `pl.json` for Polish and copying the content of the file [`fr.json`](https://github.com/sivelswhy/Zizou/blob/master/localization/fr.json) with replacing the values. Once the file done and approved by a maintainer, a maintainer will add the language to [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) _**(If not done by yourself)**_. If needed, you can check in [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) what a value mean.
 
 * Q : But why isn't there a file for English translations ?
 
