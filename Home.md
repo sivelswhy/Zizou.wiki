@@ -55,6 +55,25 @@ Here's the list of available languages (languages supported by discord)
 |   |   |  |
 |   |   |  |
 |   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
 
 
 
