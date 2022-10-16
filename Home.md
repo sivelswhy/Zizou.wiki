@@ -45,38 +45,38 @@ You can help translations with going to the [`localization file`](https://github
 
 Here's the list of available languages [(languages supported by discord)](https://discord.com/developers/docs/reference#locales)
 
-|Locale|Language Name|Native Name|
-|--- | --- | --- |
-|da|Danish|Dansk|
-|de|German|Deutsch|
-|en-GB|English, UK|English, UK|
-|en-US|English, US|English, US|
-|es-ES|Spanish|Español|
-|fr|French|Français|
-|hr|Croatian|Hrvatski|
-|it|Italian|Italiano|
-|lt|Lithuanian|Lietuviškai|
-|hu|Hungarian|Magyar|
-|nl|Dutch|Nederlands|
-|no|Norwegian|Norsk|
-|pl|Polish|Polski|
-|pt-BR|Portuguese, Brazilian|Português do Brasil|
-|ro|Romanian, Romania|Română|
-|fi|Finnish|Suomi|
-|sv-SE|Swedish|Svenska|
-|vi|Vietnamese|Tiếng Việt|
-|tr|Turkish|Türkçe|
-|cs|Czech|Čeština|
-|el|Greek|Ελληνικά|
-|bg|Bulgarian|български|
-|ru|Russian|Pусский|
-|uk|Ukrainian|Українська|
-|hi|Hindi|हिन्दी|
-|th|Thai|ไทย|
-|zh-CN|Chinese, China|中文|
-|ja|Japanese|日本語|
-|zh-TW|Chinese, Taiwan|繁體中文|
-|ko|Korean|한국어|
+|Locale|Language Name|Native Name| Country Name|
+|--- | --- | --- | --- |
+|da|Danish|Dansk| Denmark |
+|de|German|Deutsch| Germany |
+|en-GB|English, UK|English, UK| United Kingdom| 
+|en-US|English, US|English, US| United States|
+|es-ES|Spanish|Español| Spain |
+|fr|French|Français| France | 
+|hr|Croatian|Hrvatski| Croatia|
+|it|Italian|Italiano| Italia |
+|lt|Lithuanian|Lietuviškai| Lithuania|
+|hu|Hungarian|Magyar| Hungary |
+|nl|Dutch|Nederlands| Netherlands |
+|no|Norwegian|Norsk| Norway | 
+|pl|Polish|Polski|Poland|
+|pt-BR|Portuguese, Brazilian|Português do Brasil|Brazil|
+|ro|Romanian, Romania|Română|Romania|
+|fi|Finnish|Suomi|Finland|
+|sv-SE|Swedish|Svenska|Sweden|
+|vi|Vietnamese|Tiếng Việt|Vietnam|
+|tr|Turkish|Türkçe|Turkey|
+|cs|Czech|Čeština|Czech Republic|
+|el|Greek|Ελληνικά|Greece|
+|bg|Bulgarian|български|Bulgaria|
+|ru|Russian|Pусский|Russia|
+|uk|Ukrainian|Українська|Ukraine|
+|hi|Hindi|हिन्दी|India|
+|th|Thai|ไทย|Thailand|
+|zh-CN|Chinese, China|中文|China|
+|ja|Japanese|日本語|Japan|
+|zh-TW|Chinese, Taiwan|繁體中文|Taiwan|
+|ko|Korean|한국어|South Korea|
 
 
 
