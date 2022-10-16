@@ -45,37 +45,16 @@ You can help translations with going to the [`localization file`](https://github
 
 Here's the list of available languages (languages supported by discord)
 
-| Country Code  | Country name |
-| ------------- | ------------- |
-| th  | Thailand  |
-| vi  | Vietnamese |
-| he  | Hebrew (Israel) |
-| l(lowercase L)t | Lithuanian (Lithuania) |
-| pt-br  | Portuguese-Brazilian (Brazil) |
-| ja | Japanese (Japan) |
-| fi | Finnish (Finland) |
-| zh-cn | Chinese (PRC) |
-| hi | Hindi (India) |
-| de | German (Germany) |
-| hr | Croatian (Croatia) |
-| it | Italian (Italia |
-| nl | Dutch |
-| cz | Czech (Czechia) |
-| no | Norwegian (Norway) | 
-| es-ES | Spanish (Spain) |
-| uk | Ukrainian (Ukraine) |
-| bg | Bulgarian (Bulgaria |
-| da | Danish |
-| el | Greek (Greece) |
-| ro | Romanian (Romania) |
-| sv-SE | Swedish (Sweden) |
-| ru | Russian (Russia) |
-| ko | Korean (Korea) |
-| zh-tw | Chinese (Taiwan) |
-| ar | Arabic |
-| hu | Hungarian (Hungary) |
-| tr | Turkish |
-| pl | Polish |
+| Country Code  | Language name | Native Name | 
+| ------------- | ------------- | ------------- |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
+|   |   |  |
 
 
 
