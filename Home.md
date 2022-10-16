@@ -43,37 +43,40 @@ You can help translations with going to the [`localization file`](https://github
 
 * A :  Because English is the default language of the BOT, and we directly put it in the [`deployg.json`](https://github.com/sivelswhy/Zizou/blob/master/src/deployg.js) file. If some people one day need it in a localization file, we will work on it. For Discord, if a language isn't provided in the translations, it will use the default one, so English. This is why we put English and not French, to reach more people.
 
-Here's the list of available languages (languages supported by discord)
+Here's the list of available languages [(languages supported by discord)](https://discord.com/developers/docs/reference#locales)
 
-| Country Code  | Language name | Native Name | 
-| ------------- | ------------- | ------------- |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
-|   |   |  |
+|Locale|Language Name|Native Name|
+|--- | --- | --- |
+|da|Danish|Dansk|
+|de|German|Deutsch|
+|en-GB|English, UK|English, UK|
+|en-US|English, US|English, US|
+|es-ES|Spanish|Español|
+|fr|French|Français|
+|hr|Croatian|Hrvatski|
+|it|Italian|Italiano|
+|lt|Lithuanian|Lietuviškai|
+|hu|Hungarian|Magyar|
+|nl|Dutch|Nederlands|
+|no|Norwegian|Norsk|
+|pl|Polish|Polski|
+|pt-BR|Portuguese, Brazilian|Português do Brasil|
+|ro|Romanian, Romania|Română|
+|fi|Finnish|Suomi|
+|sv-SE|Swedish|Svenska|
+|vi|Vietnamese|Tiếng Việt|
+|tr|Turkish|Türkçe|
+|cs|Czech|Čeština|
+|el|Greek|Ελληνικά|
+|bg|Bulgarian|български|
+|ru|Russian|Pусский|
+|uk|Ukrainian|Українська|
+|hi|Hindi|हिन्दी|
+|th|Thai|ไทย|
+|zh-CN|Chinese, China|中文|
+|ja|Japanese|日本語|
+|zh-TW|Chinese, Taiwan|繁體中文|
+|ko|Korean|한국어|
 
 
 
